@@ -11,7 +11,7 @@ library(dplyr)
 # ============================================================
 
 # Input file containing gene clusters and genome presence/absence profiles
-input_file <- "D:/NextCloud/USDA-ARS/Nueva carpeta/pangenome.csv"
+input_file <- "path_to_pangenome/"
 
 df <- read.table(
   input_file,
@@ -151,7 +151,7 @@ filtered_df <- data.frame(
 
 write.table(
   filtered_df,
-  file = "D:/NextCloud/USDA-ARS/Nueva carpeta/Matrix_pangenome_accessory_filtered.txt",
+  file = "path_save_pangenome_accesory_filtered/",
   sep = "\t",
   row.names = FALSE,
   quote = FALSE
@@ -160,7 +160,7 @@ write.table(
 # Export gene prevalence information
 write.table(
   prevalence_summary,
-  file = "D:/NextCloud/USDA-ARS/Nueva carpeta/Gene_prevalence_summary.txt",
+  file = "path_save_prevalence_summary/",
   sep = "\t",
   row.names = FALSE,
   quote = FALSE
